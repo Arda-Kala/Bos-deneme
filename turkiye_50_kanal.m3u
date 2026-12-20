@@ -101,5 +101,31 @@ https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
 #EXTINF:-1,Cine 1
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
-#EXTINF:-1 group-title="Test",MPEG-TS Test
-https://test-streams.mux.dev/x36xhzz/url_0/193039199_mp4_h264_aac_hd_7.ts
+#EXTINF:-1 group-title="Film ve Sinema",Fanatik Max Yeşilçam
+https://catcast.ismailturret.workers.dev/fanatikmaxyesilcam.m3u8
+#EXTINF:-1 group-title="Film ve Sinema",Fanatik Max Korku
+https://catcast.ismailturret.workers.dev/fanatikmaxkorku.m3u8
+#EXTINF:-1 group-title="Film ve Sinema",Fanatik Max Deadpool
+https://catcast.ismailturret.workers.dev/fanatikmaxdeadpool.m3u8
+#EXTINF:-1 group-title="Film ve Sinema",Fanatik Max Dağ
+https://catcast.ismailturret.workers.dev/fanatikmaxdag.m3u8
+#EXTINF:-1 group-title="Dizi ve Belgesel",Fanatik Prime Kurtlar Vadisi
+https://catcast.ismailturret.workers.dev/fanatikprimekurtlarvadisi.m3u8
+#EXTINF:-1 group-title="Dizi ve Belgesel",Fanatik Prime Ed Stafford
+https://catcast.ismailturret.workers.dev/fanatikprimeEdStafford.m3u8
+#EXTINF:-1 group-title="Dizi ve Belgesel",Fanatik Prime Eşref Tek
+https://catcast.ismailturret.workers.dev/fanatikprimeesreftek.m3u8
+#EXTINF:-1 group-title="Dizi ve Belgesel",Fanatik Prime Bizimkiler
+https://catcast.ismailturret.workers.dev/fanatikprimebizimkiler.m3u8
+#EXTINF:-1 group-title="Dizi ve Belgesel",Fanatik Prime Avrupa Yakası
+https://catcast.ismailturret.workers.dev/fanatikprimeavrupayakasi.m3u8
+#EXTINF:-1 group-title="Müzik",Fanatik Music Nostalji
+https://catcast.ismailturret.workers.dev/fanatikmusicnostalji.m3u8
+#EXTINF:-1 group-title="Müzik",Fanatik Music Neşet Ertaş
+https://catcast.ismailturret.workers.dev/fanatikmusicnesetertas.m3u8
+#EXTINF:-1 group-title="Çocuk",Fanatik Kids Pepee
+https://catcast.ismailturret.workers.dev/fanatikkidspepee.m3u8
+#EXTINF:-1 group-title="Çocuk",Fanatik Kids Caillou
+https://catcast.ismailturret.workers.dev/fanatikkidscaillou.m3u8
+#EXTINF:-1 group-title="Çocuk",Fanatik Kids Şarkılar
+https://catcast.ismailturret.workers.dev/fanatikkidssarkilar.m3u8
