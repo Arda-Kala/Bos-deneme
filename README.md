@@ -1,1 +1,1 @@
-# iptv-kanal-listem
+# kanal-liste
