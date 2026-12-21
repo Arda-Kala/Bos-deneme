@@ -119,3 +119,7 @@ https://catcast.ismailturret.workers.dev/fanatikprimeesreftek.m3u8
 https://catcast.ismailturret.workers.dev/fanatikprimebizimkiler.m3u8
 #EXTINF:-1 group-title="Dizi ve Belgesel",Fanatik Prime Avrupa Yakası
 https://catcast.ismailturret.workers.dev/fanatikprimeavrupayakasi.m3u8
+#EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://turkcealtyazi.org/film/200/2395427.jpg" group-title="✨IMDb Top Rated✨",(🌟7.3)Yenilmezler: Ultron Çağı :Avengers: Age of Ultron(Aksiyon-Macera-Bilim-Kurgu)(2015)
+https://ha.vixolity.com/vs/tt2395427/
+#EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://turkcealtyazi.org/film/200/1160419.jpg" group-title="✨IMDb Top Rated✨",(🌟8.0)Dune: Çöl Gezegeni :Dune: Part One(Aksiyon-Macera-Dram)(2021)
+https://ha.vixolity.com/vs/tt1160419/
